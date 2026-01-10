@@ -1,6 +1,6 @@
 
 
-# MONGO_URI = 'mongodb+srv://22cs10an58_db_user:OLfXBLIfwdOXE4Gr@cluster0.9wxunod.mongodb.net/'
+# MONGO_URI = <database link from mongoDB>
 # DB_NAME = "test.db"
 
 # client = AsyncIOMotorClient(MONGO_URI)
